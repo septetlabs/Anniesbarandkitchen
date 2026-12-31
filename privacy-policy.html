@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Annie's bar and kitchen &mdash; FOUR ACES HOSPITALITY</title>
+  <meta name="description" content="Privacy Policy for Annie's bar and kitchen, operated by FOUR ACES HOSPITALITY. Details on data collection, WhatsApp messaging, protection, user rights, and deletion requests.">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --ink: #1c1917;
+      --ink-muted: #57534e;
+      --border: #e5dfd5;
+      --accent: #9a6b2f;
+      --accent-hover: #7f5622;
+      --accent-soft: #f5ede0;
+      --dark-bg: #1c1917;
+      --dark-ink: #faf8f5;
+      --dark-muted: #c9c1b8;
+      --radius: 12px;
+      --shadow-sm: 0 2px 10px rgba(28, 25, 23, 0.04);
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--ink);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      line-height: 1.25;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--dark-bg);
+      color: var(--dark-ink);
+      padding: 0.75rem 1.25rem;
+      z-index: 1000;
+      font-size: 0.875rem;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      min-height: 76px;
+      padding: 0.6rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 2px 10px rgba(28, 25, 23, 0.16);
+    }
+
+    .footer-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .brand-legal {
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-top: 0.15rem;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.65rem;
+      color: var(--ink);
+      cursor: pointer;
+      line-height: 1;
+    }
+
+    .nav-toggle svg {
+      display: block;
+      width: 22px;
+      height: 22px;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .site-nav a {
+      font-size: 0.925rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      position: relative;
+      padding: 0.25rem 0;
+    }
+
+    .site-nav a:hover,
+    .site-nav a.active {
+      color: var(--ink);
+    }
+
+    .site-nav a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    /* Page Hero */
+    .page-hero {
+      background: linear-gradient(145deg, #1b1816 0%, #26211e 100%);
+      color: var(--dark-ink);
+      padding: 3.75rem 0 3.25rem;
+    }
+
+    .page-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #e6c695;
+      margin-bottom: 0.65rem;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(2.2rem, 4.5vw, 3.25rem);
+      color: #ffffff;
+      margin-bottom: 0.75rem;
+    }
+
+    .page-meta {
+      font-size: 0.94rem;
+      color: var(--dark-muted);
+      margin: 0;
+    }
+
+    /* Policy Body */
+    .policy-section {
+      padding: 3.5rem 0 5rem;
+    }
+
+    .policy-card {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.75rem 3rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .summary-box {
+      background: var(--accent-soft);
+      border: 1px solid #e4d3b8;
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2.25rem;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .summary-box p {
+      margin: 0 0 0.4rem;
+      color: var(--ink);
+    }
+
+    .summary-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-block {
+      padding-top: 1.75rem;
+      margin-top: 1.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .policy-block:first-of-type {
+      padding-top: 0;
+      margin-top: 0;
+      border-top: none;
+    }
+
+    .policy-block h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .policy-block p {
+      color: var(--ink-muted);
+      margin: 0 0 0.9rem;
+    }
+
+    .policy-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-block ul {
+      margin: 0.5rem 0 1rem;
+      padding-left: 1.35rem;
+      color: var(--ink-muted);
+    }
+
+    .policy-block li {
+      margin-bottom: 0.45rem;
+    }
+
+    .policy-block strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .contact-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-top: 1rem;
+      display: grid;
+      gap: 0.55rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-box div {
+      color: var(--ink-muted);
+    }
+
+    .contact-box strong {
+      color: var(--ink);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 2rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--dark-bg);
+      color: var(--dark-muted);
+      padding: 3.5rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 0.75fr;
+      gap: 2.5rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 0.25rem;
+    }
+
+    .footer-legal {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: #e6c695;
+      margin-bottom: 0.9rem;
+    }
+
+    .footer-heading {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #ffffff;
+      margin: 0 0 0.9rem;
+    }
+
+    .footer-text {
+      font-size: 0.9rem;
+      color: var(--dark-muted);
+      margin: 0 0 0.5rem;
+      line-height: 1.6;
+    }
+
+    .footer-text a,
+    .footer-links a {
+      color: var(--dark-muted);
+    }
+
+    .footer-text a:hover,
+    .footer-links a:hover {
+      color: #e6c695;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+      padding-top: 1.5rem;
+      font-size: 0.85rem;
+      color: #b7aea4;
+    }
+
+    .footer-bottom a {
+      color: #e6c695;
+    }
+
+    .footer-bottom a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 980px) {
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .site-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.5rem 1.25rem;
+        gap: 0.85rem;
+        box-shadow: 0 12px 24px rgba(28, 25, 23, 0.08);
+        display: none;
+      }
+
+      .site-nav.open {
+        display: flex;
+      }
+
+      .site-nav a {
+        width: 100%;
+        padding: 0.3rem 0;
+      }
+
+      .policy-card {
+        padding: 1.75rem 1.35rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Annie's bar and kitchen home">
+        <img class="brand-logo" src="logo.png" alt="Annie's bar and kitchen logo" width="48" height="48">
+        <span class="brand-text">
+          <span class="brand-name">Annie's bar and kitchen</span>
+          <span class="brand-legal">FOUR ACES HOSPITALITY</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="privacy-policy.html" class="active">Privacy Policy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="page-kicker">FOUR ACES HOSPITALITY</span>
+        <h1>Privacy Policy</h1>
+        <p class="page-meta">Effective Date: December 31, 2026 &nbsp;|&nbsp; Last Updated: December 31, 2026</p>
+      </div>
+    </section>
+
+    <!-- Policy Content -->
+    <section class="policy-section">
+      <div class="container">
+        <article class="policy-card">
+          <div class="summary-box">
+            <p><strong>Legal Business Name:</strong> FOUR ACES HOSPITALITY</p>
+            <p><strong>Brand / Display Name:</strong> Annie's bar and kitchen</p>
+            <p><strong>Registered Address:</strong> 13D, Lane No 7, TP No 26, FP No 373, Lane No 9, Koregaon Park, Pune City, Pune, MAHARASHTRA, 411001</p>
+            <p><strong>Phone:</strong> +91 91753 92202 &nbsp;|&nbsp; <strong>Email:</strong> anniesbarandkitchen04@gmail.com</p>
+          </div>
+
+          <section class="policy-block">
+            <h2>1. Introduction</h2>
+            <p>
+              This Privacy Policy describes how <strong>FOUR ACES HOSPITALITY</strong>, operating under the brand name <strong>Annie's bar and kitchen</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;), collects, uses, stores, protects, and deletes personal information when you visit our website, contact us by phone or email, or communicate with us through messaging platforms including WhatsApp Business.
+            </p>
+            <p>
+              We respect your privacy and are committed to handling personal data transparently and securely in accordance with applicable data protection laws.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>2. Information We Collect</h2>
+            <p>Depending on how you interact with us, we may collect the following categories of information:</p>
+            <ul>
+              <li><strong>Contact Information:</strong> Your name, phone number, WhatsApp number, and email address when you contact us or submit an enquiry.</li>
+              <li><strong>Messaging &amp; Communication Data:</strong> The content of messages, inquiries, table reservation requests, takeaway or delivery details, private event briefs, and feedback shared via WhatsApp, phone, or email.</li>
+              <li><strong>Booking &amp; Service Preferences:</strong> Preferred dates, times, party size, dietary requests, or event requirements needed to fulfil your request.</li>
+              <li><strong>Basic Technical Data:</strong> Standard server log information (such as browser type, device type, approximate request time, and IP address) generated automatically by our static website hosting provider for security and reliability.</li>
+            </ul>
+          </section>
+
+          <section class="policy-block">
+            <h2>3. How We Use Your Information</h2>
+            <p>We use the information we collect solely for legitimate business and customer-service purposes, including:</p>
+            <ul>
+              <li>Responding to your enquiries, messages, and requests for information.</li>
+              <li>Managing and confirming table reservations, takeaway orders, and private event bookings.</li>
+              <li>Providing customer support and sending service updates via WhatsApp, phone, or email (only where you have initiated contact or opted in).</li>
+              <li>Improving our hospitality offerings, guest experience, and communication quality.</li>
+              <li>Complying with legal, regulatory, accounting, or tax obligations and preventing misuse or fraud.</li>
+            </ul>
+            <p>
+              We do <strong>not</strong> sell, rent, or trade your personal information to third parties for their independent marketing purposes.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>4. WhatsApp Business &amp; Third-Party Platforms</h2>
+            <p>
+              When you choose to message us on WhatsApp or via links on our website, your communication is processed through the WhatsApp Business Platform operated by Meta Platforms, Inc. (or its affiliates). Those interactions are also subject to WhatsApp's and Meta's own terms and privacy policies.
+            </p>
+            <p>
+              We only send WhatsApp messages to respond to customer-initiated enquiries, share requested booking or order confirmations, or communicate updates to users who have provided consent.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>5. Data Sharing &amp; Protection</h2>
+            <p>
+              We restrict access to personal information to authorised staff and trusted service providers (such as website hosting, email, or messaging infrastructure providers) who need it strictly to support our operations and are obligated to keep it confidential. We may also disclose information where required by law, court order, or government authority.
+            </p>
+            <p>
+              We implement reasonable administrative, technical, and physical safeguards &mdash; including access controls, secure HTTPS transport, and limited data retention &mdash; to protect your personal data from unauthorised access, loss, misuse, or alteration.
+            </p>
+            <p>
+              We retain personal data only for as long as necessary to fulfil the purpose for which it was collected, respond to follow-up enquiries, or comply with applicable legal requirements.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>6. Cookies</h2>
+            <p>
+              This static website does not deploy invasive advertising cookies or third-party behavioral tracking scripts. Basic technical functionality (such as fonts or hosting security features) may process standard request metadata. External links, such as WhatsApp, are governed by the respective third party's cookie and privacy practices.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>7. Your Privacy Rights</h2>
+            <p>Subject to applicable law, you have the right to:</p>
+            <ul>
+              <li>Request access to the personal information we hold about you.</li>
+              <li>Request correction of inaccurate or incomplete personal information.</li>
+              <li>Withdraw consent for future communications at any time.</li>
+              <li>Request deletion of your personal information where we are no longer legally required to retain it.</li>
+            </ul>
+          </section>
+
+          <section class="policy-block">
+            <h2>8. Opt-Out &amp; Data Deletion Instructions</h2>
+            <p>You can opt out of future messages or request permanent deletion of your data using either method below:</p>
+            <ul>
+              <li><strong>WhatsApp Opt-Out:</strong> Reply <strong>STOP</strong> or <strong>UNSUBSCRIBE</strong> to any message in your WhatsApp chat with us, and we will stop sending non-essential updates.</li>
+              <li><strong>Data Deletion Request via Email:</strong> Send an email to <a href="mailto:anniesbarandkitchen04@gmail.com">anniesbarandkitchen04@gmail.com</a> with the subject line <strong>&ldquo;Data Deletion Request&rdquo;</strong>. Please include your full name and the phone number or email address associated with your past enquiry or booking so we can locate your records.</li>
+            </ul>
+            <p>
+              We will verify your request and respond &mdash; completing deletion where permitted by law &mdash; within <strong>7 business days</strong>.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>9. Changes to This Privacy Policy</h2>
+            <p>
+              We may update this Privacy Policy from time to time to reflect changes in our operations, messaging practices, or legal requirements. Any updates will be published on this page along with a revised &ldquo;Last Updated&rdquo; date.
+            </p>
+          </section>
+
+          <section class="policy-block">
+            <h2>10. Contact Us for Privacy Queries</h2>
+            <p>
+              If you have any questions, concerns, or requests regarding this Privacy Policy or how your personal data is handled, please contact:
+            </p>
+            <div class="contact-box">
+              <div><strong>Legal Business Name:</strong> FOUR ACES HOSPITALITY</div>
+              <div><strong>Brand / Display Name:</strong> Annie's bar and kitchen</div>
+              <div><strong>Registered Address:</strong> 13D, Lane No 7, TP No 26, FP No 373, Lane No 9, Koregaon Park, Pune City, Pune, MAHARASHTRA, 411001</div>
+              <div><strong>Phone / WhatsApp:</strong> <a href="tel:+919175392202">+91 91753 92202</a></div>
+              <div><strong>Email:</strong> <a href="mailto:anniesbarandkitchen04@gmail.com">anniesbarandkitchen04@gmail.com</a></div>
+              <div><strong>Business Hours:</strong> Mon&ndash;Sun, 12:00 PM &ndash; 11:30 PM</div>
+            </div>
+          </section>
+
+          <a class="back-link" href="index.html">
+            &larr; Back to Home
+          </a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <img class="footer-logo" src="logo.png" alt="Annie's bar and kitchen logo" width="56" height="56">
+            <div>
+              <div class="footer-brand" style="margin-bottom: 0.1rem;">Annie's bar and kitchen</div>
+              <div class="footer-legal" style="margin-bottom: 0;">FOUR ACES HOSPITALITY</div>
+            </div>
+          </div>
+          <p class="footer-text">
+            Serving fresh food, crafted beverages, and warm hospitality for dine-in guests, takeaway orders, and private gatherings.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact &amp; Address</h4>
+          <p class="footer-text">13D, Lane No 7, TP No 26, FP No 373, Lane No 9, Koregaon Park, Pune City, Pune, MAHARASHTRA, 411001</p>
+          <p class="footer-text">Phone: <a href="tel:+919175392202">+91 91753 92202</a></p>
+          <p class="footer-text">Email: <a href="mailto:anniesbarandkitchen04@gmail.com">anniesbarandkitchen04@gmail.com</a></p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 FOUR ACES HOSPITALITY. All rights reserved.</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('primary-nav');
+      if (!toggle || !nav) return;
+
+      toggle.addEventListener('click', function () {
+        var isOpen = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
